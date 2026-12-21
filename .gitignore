@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.tmp
+src/build/
+dist/
+build/
+*.log
+*.bak
+起义联机0.8.exe
+player_config.json
+session.json
+last_run.log
+
+# Game-extracted UI resources (copyright gray area; generate locally from legally owned game files)
+src/data/lan_entry_resources.bin
+
+# Built executables
+*.exe
+
+# Virtualenv
+.venv/

@@ -1,0 +1,458 @@
+stub=0x10012000
+player_name=主机甲
+
+0x10012000: a1 60 0c 20 10           mov eax, dword ptr [0x10200c60]
+0x10012005: 85 c0                    test eax, eax
+0x10012007: 75 09                    jne 0x10012012
+0x10012009: a1 4c 73 cf 00           mov eax, dword ptr [0xcf734c]
+0x1001200E: 85 c0                    test eax, eax
+0x10012010: 74 12                    je 0x10012024
+0x10012012: ff 05 00 21 01 10        inc dword ptr [0x10012100]
+0x10012018: 68 58 01 00 00           push 0x158
+0x1001201D: b8 1c cb b0 00           mov eax, 0xb0cb1c
+0x10012022: ff e0                    jmp eax
+0x10012024: 68 8c 01 00 00           push 0x18c
+0x10012029: b8 1c cb b0 00           mov eax, 0xb0cb1c
+0x1001202E: ff e0                    jmp eax
+0x10012030: 90                       nop 
+0x10012031: 90                       nop 
+0x10012032: 90                       nop 
+0x10012033: 90                       nop 
+0x10012034: 90                       nop 
+0x10012035: 90                       nop 
+0x10012036: 90                       nop 
+0x10012037: 90                       nop 
+0x10012038: 90                       nop 
+0x10012039: 90                       nop 
+0x1001203A: 90                       nop 
+0x1001203B: 90                       nop 
+0x1001203C: 90                       nop 
+0x1001203D: 90                       nop 
+0x1001203E: 90                       nop 
+0x1001203F: 90                       nop 
+0x10012040: 8b 15 60 0c 20 10        mov edx, dword ptr [0x10200c60]
+0x10012046: 85 d2                    test edx, edx
+0x10012048: 75 0a                    jne 0x10012054
+0x1001204A: 8b 15 4c 73 cf 00        mov edx, dword ptr [0xcf734c]
+0x10012050: 85 d2                    test edx, edx
+0x10012052: 74 21                    je 0x10012075
+0x10012054: 8b 15 00 58 20 10        mov edx, dword ptr [0x10205800]
+0x1001205A: 85 d2                    test edx, edx
+0x1001205C: 75 06                    jne 0x10012064
+0x1001205E: 8b 15 4c 73 cf 00        mov edx, dword ptr [0xcf734c]
+0x10012064: 89 54 24 08              mov dword ptr [esp + 8], edx
+0x10012068: ff 05 04 21 01 10        inc dword ptr [0x10012104]
+0x1001206E: ba 00 27 00 10           mov edx, 0x10002700
+0x10012073: ff e2                    jmp edx
+0x10012075: ba 20 35 b3 00           mov edx, 0xb33520
+0x1001207A: ff e2                    jmp edx
+0x1001207C: 90                       nop 
+0x1001207D: 90                       nop 
+0x1001207E: 90                       nop 
+0x1001207F: 90                       nop 
+0x10012080: 8b 15 60 0c 20 10        mov edx, dword ptr [0x10200c60]
+0x10012086: 85 d2                    test edx, edx
+0x10012088: 75 0a                    jne 0x10012094
+0x1001208A: 8b 15 4c 73 cf 00        mov edx, dword ptr [0xcf734c]
+0x10012090: 85 d2                    test edx, edx
+0x10012092: 74 1a                    je 0x100120ae
+0x10012094: 3d 32 b9 49 72           cmp eax, 0x7249b932
+0x10012099: 75 13                    jne 0x100120ae
+0x1001209B: 89 3d 0c 21 01 10        mov dword ptr [0x1001210c], edi
+0x100120A1: ff 05 08 21 01 10        inc dword ptr [0x10012108]
+0x100120A7: ba 17 cb b0 00           mov edx, 0xb0cb17
+0x100120AC: ff e2                    jmp edx
+0x100120AE: 3d 5d 73 d6 e0           cmp eax, 0xe0d6735d
+0x100120B3: ba df ca b0 00           mov edx, 0xb0cadf
+0x100120B8: ff e2                    jmp edx
+0x100120BA: 90                       nop 
+0x100120BB: 90                       nop 
+0x100120BC: 90                       nop 
+0x100120BD: 90                       nop 
+0x100120BE: 90                       nop 
+0x100120BF: 90                       nop 
+0x100120C0: 90                       nop 
+0x100120C1: 90                       nop 
+0x100120C2: 90                       nop 
+0x100120C3: 90                       nop 
+0x100120C4: 90                       nop 
+0x100120C5: 90                       nop 
+0x100120C6: 90                       nop 
+0x100120C7: 90                       nop 
+0x100120C8: 90                       nop 
+0x100120C9: 90                       nop 
+0x100120CA: 90                       nop 
+0x100120CB: 90                       nop 
+0x100120CC: 90                       nop 
+0x100120CD: 90                       nop 
+0x100120CE: 90                       nop 
+0x100120CF: 90                       nop 
+0x100120D0: 90                       nop 
+0x100120D1: 90                       nop 
+0x100120D2: 90                       nop 
+0x100120D3: 90                       nop 
+0x100120D4: 90                       nop 
+0x100120D5: 90                       nop 
+0x100120D6: 90                       nop 
+0x100120D7: 90                       nop 
+0x100120D8: 90                       nop 
+0x100120D9: 90                       nop 
+0x100120DA: 90                       nop 
+0x100120DB: 90                       nop 
+0x100120DC: 90                       nop 
+0x100120DD: 90                       nop 
+0x100120DE: 90                       nop 
+0x100120DF: 90                       nop 
+0x100120E0: 90                       nop 
+0x100120E1: 90                       nop 
+0x100120E2: 90                       nop 
+0x100120E3: 90                       nop 
+0x100120E4: 90                       nop 
+0x100120E5: 90                       nop 
+0x100120E6: 90                       nop 
+0x100120E7: 90                       nop 
+0x100120E8: 90                       nop 
+0x100120E9: 90                       nop 
+0x100120EA: 90                       nop 
+0x100120EB: 90                       nop 
+0x100120EC: 90                       nop 
+0x100120ED: 90                       nop 
+0x100120EE: 90                       nop 
+0x100120EF: 90                       nop 
+0x100120F0: 90                       nop 
+0x100120F1: 90                       nop 
+0x100120F2: 90                       nop 
+0x100120F3: 90                       nop 
+0x100120F4: 90                       nop 
+0x100120F5: 90                       nop 
+0x100120F6: 90                       nop 
+0x100120F7: 90                       nop 
+0x100120F8: 90                       nop 
+0x100120F9: 90                       nop 
+0x100120FA: 90                       nop 
+0x100120FB: 90                       nop 
+0x100120FC: 90                       nop 
+0x100120FD: 90                       nop 
+0x100120FE: 90                       nop 
+0x100120FF: 90                       nop 
+0x10012100: 00 00                    add byte ptr [eax], al
+0x10012102: 00 00                    add byte ptr [eax], al
+0x10012104: 00 00                    add byte ptr [eax], al
+0x10012106: 00 00                    add byte ptr [eax], al
+0x10012108: 00 00                    add byte ptr [eax], al
+0x1001210A: 00 00                    add byte ptr [eax], al
+0x1001210C: 00 00                    add byte ptr [eax], al
+0x1001210E: 00 00                    add byte ptr [eax], al
+0x10012110: 51                       push ecx
+0x10012111: 52                       push edx
+0x10012112: 8b 0d 24 73 cf 00        mov ecx, dword ptr [0xcf7324]
+0x10012118: 85 c9                    test ecx, ecx
+0x1001211A: 74 22                    je 0x1001213e
+0x1001211C: 8b 01                    mov eax, dword ptr [ecx]
+0x1001211E: 8b 80 d8 00 00 00        mov eax, dword ptr [eax + 0xd8]
+0x10012124: ff d0                    call eax
+0x10012126: 85 c0                    test eax, eax
+0x10012128: 74 14                    je 0x1001213e
+0x1001212A: 89 c1                    mov ecx, eax
+0x1001212C: b8 10 04 00 10           mov eax, 0x10000410
+0x10012131: ff d0                    call eax
+0x10012133: 84 c0                    test al, al
+0x10012135: 74 07                    je 0x1001213e
+0x10012137: b8 01 00 00 00           mov eax, 1
+0x1001213C: eb 0c                    jmp 0x1001214a
+0x1001213E: 31 c0                    xor eax, eax
+0x10012140: 83 3d 50 73 cf 00 00     cmp dword ptr [0xcf7350], 0
+0x10012147: 0f 95 c0                 setne al
+0x1001214A: 5a                       pop edx
+0x1001214B: 59                       pop ecx
+0x1001214C: 50                       push eax
+0x1001214D: ba 9a c8 b0 00           mov edx, 0xb0c89a
+0x10012152: ff e2                    jmp edx
+0x10012154: 90                       nop 
+0x10012155: 90                       nop 
+0x10012156: 90                       nop 
+0x10012157: 90                       nop 
+0x10012158: 90                       nop 
+0x10012159: 90                       nop 
+0x1001215A: 90                       nop 
+0x1001215B: 90                       nop 
+0x1001215C: 90                       nop 
+0x1001215D: 90                       nop 
+0x1001215E: 90                       nop 
+0x1001215F: 90                       nop 
+0x10012160: 90                       nop 
+0x10012161: 90                       nop 
+0x10012162: 90                       nop 
+0x10012163: 90                       nop 
+0x10012164: 90                       nop 
+0x10012165: 90                       nop 
+0x10012166: 90                       nop 
+0x10012167: 90                       nop 
+0x10012168: 90                       nop 
+0x10012169: 90                       nop 
+0x1001216A: 90                       nop 
+0x1001216B: 90                       nop 
+0x1001216C: 90                       nop 
+0x1001216D: 90                       nop 
+0x1001216E: 90                       nop 
+0x1001216F: 90                       nop 
+0x10012170: 90                       nop 
+0x10012171: 90                       nop 
+0x10012172: 90                       nop 
+0x10012173: 90                       nop 
+0x10012174: 90                       nop 
+0x10012175: 90                       nop 
+0x10012176: 90                       nop 
+0x10012177: 90                       nop 
+0x10012178: 90                       nop 
+0x10012179: 90                       nop 
+0x1001217A: 90                       nop 
+0x1001217B: 90                       nop 
+0x1001217C: 90                       nop 
+0x1001217D: 90                       nop 
+0x1001217E: 90                       nop 
+0x1001217F: 90                       nop 
+0x10012180: 90                       nop 
+0x10012181: 90                       nop 
+0x10012182: 90                       nop 
+0x10012183: 90                       nop 
+0x10012184: 90                       nop 
+0x10012185: 90                       nop 
+0x10012186: 90                       nop 
+0x10012187: 90                       nop 
+0x10012188: 90                       nop 
+0x10012189: 90                       nop 
+0x1001218A: 90                       nop 
+0x1001218B: 90                       nop 
+0x1001218C: 90                       nop 
+0x1001218D: 90                       nop 
+0x1001218E: 90                       nop 
+0x1001218F: 90                       nop 
+0x10012190: 90                       nop 
+0x10012191: 90                       nop 
+0x10012192: 90                       nop 
+0x10012193: 90                       nop 
+0x10012194: 90                       nop 
+0x10012195: 90                       nop 
+0x10012196: 90                       nop 
+0x10012197: 90                       nop 
+0x10012198: 90                       nop 
+0x10012199: 90                       nop 
+0x1001219A: 90                       nop 
+0x1001219B: 90                       nop 
+0x1001219C: 90                       nop 
+0x1001219D: 90                       nop 
+0x1001219E: 90                       nop 
+0x1001219F: 90                       nop 
+0x100121A0: e4 b8                    in al, 0xb8
+0x100121A2: bb e6 9c ba e7           mov ebx, 0xe7ba9ce6
+0x100121A7: 94                       xchg esp, eax
+0x100121A8: b2 00                    mov dl, 0
+0x100121AA: 00 00                    add byte ptr [eax], al
+0x100121AC: 00 00                    add byte ptr [eax], al
+0x100121AE: 00 00                    add byte ptr [eax], al
+0x100121B0: 00 00                    add byte ptr [eax], al
+0x100121B2: 00 00                    add byte ptr [eax], al
+0x100121B4: 00 00                    add byte ptr [eax], al
+0x100121B6: 00 00                    add byte ptr [eax], al
+0x100121B8: 00 00                    add byte ptr [eax], al
+0x100121BA: 00 00                    add byte ptr [eax], al
+0x100121BC: 00 00                    add byte ptr [eax], al
+0x100121BE: 00 00                    add byte ptr [eax], al
+0x100121C0: 3b 4e 3a                 cmp ecx, dword ptr [esi + 0x3a]
+0x100121C3: 67 32 75 00              xor dh, byte ptr [di]
+0x100121C7: 00 00                    add byte ptr [eax], al
+0x100121C9: 00 00                    add byte ptr [eax], al
+0x100121CB: 00 00                    add byte ptr [eax], al
+0x100121CD: 00 00                    add byte ptr [eax], al
+0x100121CF: 00 00                    add byte ptr [eax], al
+0x100121D1: 00 00                    add byte ptr [eax], al
+0x100121D3: 00 00                    add byte ptr [eax], al
+0x100121D5: 00 00                    add byte ptr [eax], al
+0x100121D7: 00 00                    add byte ptr [eax], al
+0x100121D9: 00 00                    add byte ptr [eax], al
+0x100121DB: 00 00                    add byte ptr [eax], al
+0x100121DD: 00 00                    add byte ptr [eax], al
+0x100121DF: 00 00                    add byte ptr [eax], al
+0x100121E1: 00 00                    add byte ptr [eax], al
+0x100121E3: 00 00                    add byte ptr [eax], al
+0x100121E5: 00 00                    add byte ptr [eax], al
+0x100121E7: 00 00                    add byte ptr [eax], al
+0x100121E9: 00 00                    add byte ptr [eax], al
+0x100121EB: 00 00                    add byte ptr [eax], al
+0x100121ED: 00 00                    add byte ptr [eax], al
+0x100121EF: 00 00                    add byte ptr [eax], al
+0x100121F1: 00 00                    add byte ptr [eax], al
+0x100121F3: 00 00                    add byte ptr [eax], al
+0x100121F5: 00 00                    add byte ptr [eax], al
+0x100121F7: 00 00                    add byte ptr [eax], al
+0x100121F9: 00 00                    add byte ptr [eax], al
+0x100121FB: 00 00                    add byte ptr [eax], al
+0x100121FD: 00 00                    add byte ptr [eax], al
+0x100121FF: 00 00                    add byte ptr [eax], al
+0x10012201: 00 00                    add byte ptr [eax], al
+0x10012203: 00 00                    add byte ptr [eax], al
+0x10012205: 00 00                    add byte ptr [eax], al
+0x10012207: 00 00                    add byte ptr [eax], al
+0x10012209: 00 00                    add byte ptr [eax], al
+0x1001220B: 00 00                    add byte ptr [eax], al
+0x1001220D: 00 00                    add byte ptr [eax], al
+0x1001220F: 00 00                    add byte ptr [eax], al
+0x10012211: 00 00                    add byte ptr [eax], al
+0x10012213: 00 00                    add byte ptr [eax], al
+0x10012215: 00 00                    add byte ptr [eax], al
+0x10012217: 00 00                    add byte ptr [eax], al
+0x10012219: 00 00                    add byte ptr [eax], al
+0x1001221B: 00 00                    add byte ptr [eax], al
+0x1001221D: 00 00                    add byte ptr [eax], al
+0x1001221F: 00 00                    add byte ptr [eax], al
+0x10012221: 00 00                    add byte ptr [eax], al
+0x10012223: 00 00                    add byte ptr [eax], al
+0x10012225: 00 00                    add byte ptr [eax], al
+0x10012227: 00 00                    add byte ptr [eax], al
+0x10012229: 00 00                    add byte ptr [eax], al
+0x1001222B: 00 00                    add byte ptr [eax], al
+0x1001222D: 00 00                    add byte ptr [eax], al
+0x1001222F: 00 00                    add byte ptr [eax], al
+0x10012231: 00 00                    add byte ptr [eax], al
+0x10012233: 00 00                    add byte ptr [eax], al
+0x10012235: 00 00                    add byte ptr [eax], al
+0x10012237: 00 00                    add byte ptr [eax], al
+0x10012239: 00 00                    add byte ptr [eax], al
+0x1001223B: 00 00                    add byte ptr [eax], al
+0x1001223D: 00 00                    add byte ptr [eax], al
+0x1001223F: 00 00                    add byte ptr [eax], al
+0x10012241: 00 00                    add byte ptr [eax], al
+0x10012243: 00 00                    add byte ptr [eax], al
+0x10012245: 00 00                    add byte ptr [eax], al
+0x10012247: 00 00                    add byte ptr [eax], al
+0x10012249: 00 00                    add byte ptr [eax], al
+0x1001224B: 00 00                    add byte ptr [eax], al
+0x1001224D: 00 00                    add byte ptr [eax], al
+0x1001224F: 00 00                    add byte ptr [eax], al
+0x10012251: 00 00                    add byte ptr [eax], al
+0x10012253: 00 00                    add byte ptr [eax], al
+0x10012255: 00 00                    add byte ptr [eax], al
+0x10012257: 00 00                    add byte ptr [eax], al
+0x10012259: 00 00                    add byte ptr [eax], al
+0x1001225B: 00 00                    add byte ptr [eax], al
+0x1001225D: 00 00                    add byte ptr [eax], al
+0x1001225F: 00 00                    add byte ptr [eax], al
+0x10012261: 00 00                    add byte ptr [eax], al
+0x10012263: 00 00                    add byte ptr [eax], al
+0x10012265: 00 00                    add byte ptr [eax], al
+0x10012267: 00 00                    add byte ptr [eax], al
+0x10012269: 00 00                    add byte ptr [eax], al
+0x1001226B: 00 00                    add byte ptr [eax], al
+0x1001226D: 00 00                    add byte ptr [eax], al
+0x1001226F: 00 00                    add byte ptr [eax], al
+0x10012271: 00 00                    add byte ptr [eax], al
+0x10012273: 00 00                    add byte ptr [eax], al
+0x10012275: 00 00                    add byte ptr [eax], al
+0x10012277: 00 00                    add byte ptr [eax], al
+0x10012279: 00 00                    add byte ptr [eax], al
+0x1001227B: 00 00                    add byte ptr [eax], al
+0x1001227D: 00 00                    add byte ptr [eax], al
+0x1001227F: 00 00                    add byte ptr [eax], al
+0x10012281: 00 00                    add byte ptr [eax], al
+0x10012283: 00 00                    add byte ptr [eax], al
+0x10012285: 00 00                    add byte ptr [eax], al
+0x10012287: 00 00                    add byte ptr [eax], al
+0x10012289: 00 00                    add byte ptr [eax], al
+0x1001228B: 00 00                    add byte ptr [eax], al
+0x1001228D: 00 00                    add byte ptr [eax], al
+0x1001228F: 00 00                    add byte ptr [eax], al
+0x10012291: 00 00                    add byte ptr [eax], al
+0x10012293: 00 00                    add byte ptr [eax], al
+0x10012295: 00 00                    add byte ptr [eax], al
+0x10012297: 00 00                    add byte ptr [eax], al
+0x10012299: 00 00                    add byte ptr [eax], al
+0x1001229B: 00 00                    add byte ptr [eax], al
+0x1001229D: 00 00                    add byte ptr [eax], al
+0x1001229F: 00 00                    add byte ptr [eax], al
+0x100122A1: 00 00                    add byte ptr [eax], al
+0x100122A3: 00 00                    add byte ptr [eax], al
+0x100122A5: 00 00                    add byte ptr [eax], al
+0x100122A7: 00 00                    add byte ptr [eax], al
+0x100122A9: 00 00                    add byte ptr [eax], al
+0x100122AB: 00 00                    add byte ptr [eax], al
+0x100122AD: 00 00                    add byte ptr [eax], al
+0x100122AF: 00 00                    add byte ptr [eax], al
+0x100122B1: 00 00                    add byte ptr [eax], al
+0x100122B3: 00 00                    add byte ptr [eax], al
+0x100122B5: 00 00                    add byte ptr [eax], al
+0x100122B7: 00 00                    add byte ptr [eax], al
+0x100122B9: 00 00                    add byte ptr [eax], al
+0x100122BB: 00 00                    add byte ptr [eax], al
+0x100122BD: 00 00                    add byte ptr [eax], al
+0x100122BF: 00 c2                    add dl, al
+0x100122C1: 04 00                    add al, 0
+0x100122C3: 00 00                    add byte ptr [eax], al
+0x100122C5: 00 00                    add byte ptr [eax], al
+0x100122C7: 00 00                    add byte ptr [eax], al
+0x100122C9: 00 00                    add byte ptr [eax], al
+0x100122CB: 00 00                    add byte ptr [eax], al
+0x100122CD: 00 00                    add byte ptr [eax], al
+0x100122CF: 00 00                    add byte ptr [eax], al
+0x100122D1: 00 00                    add byte ptr [eax], al
+0x100122D3: 00 00                    add byte ptr [eax], al
+0x100122D5: 00 00                    add byte ptr [eax], al
+0x100122D7: 00 00                    add byte ptr [eax], al
+0x100122D9: 00 00                    add byte ptr [eax], al
+0x100122DB: 00 00                    add byte ptr [eax], al
+0x100122DD: 00 00                    add byte ptr [eax], al
+0x100122DF: 00 00                    add byte ptr [eax], al
+0x100122E1: 00 00                    add byte ptr [eax], al
+0x100122E3: 00 00                    add byte ptr [eax], al
+0x100122E5: 00 00                    add byte ptr [eax], al
+0x100122E7: 00 00                    add byte ptr [eax], al
+0x100122E9: 00 00                    add byte ptr [eax], al
+0x100122EB: 00 00                    add byte ptr [eax], al
+0x100122ED: 00 00                    add byte ptr [eax], al
+0x100122EF: 00 00                    add byte ptr [eax], al
+0x100122F1: 00 00                    add byte ptr [eax], al
+0x100122F3: 00 00                    add byte ptr [eax], al
+0x100122F5: 00 00                    add byte ptr [eax], al
+0x100122F7: 00 00                    add byte ptr [eax], al
+0x100122F9: 00 00                    add byte ptr [eax], al
+0x100122FB: 00 00                    add byte ptr [eax], al
+0x100122FD: 00 00                    add byte ptr [eax], al
+0x100122FF: 00 51 56                 add byte ptr [ecx + 0x56], dl
+0x10012302: 8b 74 24 0c              mov esi, dword ptr [esp + 0xc]
+0x10012306: 85 f6                    test esi, esi
+0x10012308: 74 1e                    je 0x10012328
+0x1001230A: 68 c0 21 01 10           push 0x100121c0
+0x1001230F: 8d 4e 30                 lea ecx, [esi + 0x30]
+0x10012312: ba 30 35 4d 00           mov edx, 0x4d3530
+0x10012317: ff d2                    call edx
+0x10012319: 68 a0 21 01 10           push 0x100121a0
+0x1001231E: 8d 4e 34                 lea ecx, [esi + 0x34]
+0x10012321: ba 30 31 4d 00           mov edx, 0x4d3130
+0x10012326: ff d2                    call edx
+0x10012328: 5e                       pop esi
+0x10012329: 59                       pop ecx
+0x1001232A: ba f0 a9 00 10           mov edx, 0x1000a9f0
+0x1001232F: ff e2                    jmp edx
+0x10012331: 00 00                    add byte ptr [eax], al
+0x10012333: 00 00                    add byte ptr [eax], al
+0x10012335: 00 00                    add byte ptr [eax], al
+0x10012337: 00 00                    add byte ptr [eax], al
+0x10012339: 00 00                    add byte ptr [eax], al
+0x1001233B: 00 00                    add byte ptr [eax], al
+0x1001233D: 00 00                    add byte ptr [eax], al
+0x1001233F: 00 00                    add byte ptr [eax], al
+0x10012341: 00 00                    add byte ptr [eax], al
+0x10012343: 00 00                    add byte ptr [eax], al
+0x10012345: 00 00                    add byte ptr [eax], al
+0x10012347: 00 00                    add byte ptr [eax], al
+0x10012349: 00 00                    add byte ptr [eax], al
+0x1001234B: 00 00                    add byte ptr [eax], al
+0x1001234D: 00 00                    add byte ptr [eax], al
+0x1001234F: 00 00                    add byte ptr [eax], al
+0x10012351: 00 00                    add byte ptr [eax], al
+0x10012353: 00 00                    add byte ptr [eax], al
+0x10012355: 00 00                    add byte ptr [eax], al
+0x10012357: 00 00                    add byte ptr [eax], al
+0x10012359: 00 00                    add byte ptr [eax], al
+0x1001235B: 00 00                    add byte ptr [eax], al
+0x1001235D: 00 00                    add byte ptr [eax], al

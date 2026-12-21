@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "source": "F:\\KimiData\\kimi\\tasks\\2026-11-13\\11-10-45-163f8113\\source_snapshot\\LANMenuTest\\RA3.DLC\\Data\\Apt.big",
+  "output": "F:\\KimiData\\kimi\\tasks\\2026-11-13\\11-10-45-163f8113\\source_snapshot\\LANMenuTest\\Apt.lan_results_fix.big",
+  "source_sha256": "6591aa65ba68adbc83403c94af3fc87461ced21cd2858707f9dd81401367fa82",
+  "output_sha256": "252d7b7231a34a695871ef879fa8a6e7a2f19f5a12d7488c34426e33d69671a1",
+  "entry_count": 2244,
+  "modified_entries": [
+    {
+      "name": "data\\aptui\\main_mouse.bin",
+      "patched": true,
+      "condition_offset": "0x15CC",
+      "changed_byte_count": 6,
+      "changed_offsets": [
+        "0x15CE",
+        "0x15CF",
+        "0x15D0",
+        "0x15D1",
+        "0x15D2",
+        "0x15D3"
+      ],
+      "unpacked_size": 188768,
+      "unpacked_sha256_before": "4431e959298d274f9236d27371ebb5e5e1de4635025ae20dad9f69d911b87cb9",
+      "unpacked_sha256_after": "6dbae1b575f270a61b19d93c22ed499d797635368cd968c4dd9a1ff38ac4ccd0",
+      "packed_sha256_before": "9fe638be23797cb7afd58299934d6307a28da11f8be7251da606b745428725d1",
+      "packed_sha256_after": "f2551c0b6932fdbff885b4eb6889d799b5e684e775ec72819bf36a8b4ec989f6",
+      "new_offset": "0xE624254"
+    },
+    {
+      "name": "data\\aptui\\main_mouse_l.bin",
+      "patched": true,
+      "condition_offset": "0x15CC",
+      "changed_byte_count": 6,
+      "changed_offsets": [
+        "0x15CE",
+        "0x15CF",
+        "0x15D0",
+        "0x15D1",
+        "0x15D2",
+        "0x15D3"
+      ],
+      "unpacked_size": 188768,
+      "unpacked_sha256_before": "7533238ea465a2ab936b4964aece6b52b53fb9085cc4b85309024c4ab9256367",
+      "unpacked_sha256_after": "744e947d2acbb9eefb6d9a9c03edb8a02ece138eefd735b6ebee3c28762bda76",
+      "packed_sha256_before": "c855840d4f686c125fc57ab655cd649ce4af8f29de344ab7327d255410034964",
+      "packed_sha256_after": "c1f1287a71cf7f5dadf56e1e64e33ab78a783025d1edb47b1c0d191a35b3d869",
+      "new_offset": "0xE652BCF"
+    },
+    {
+      "name": "data\\aptui\\main_mouse_m.bin",
+      "patched": true,
+      "condition_offset": "0x15CC",
+      "changed_byte_count": 6,
+      "changed_offsets": [
+        "0x15CE",
+        "0x15CF",
+        "0x15D0",
+        "0x15D1",
+        "0x15D2",
+        "0x15D3"
+      ],
+      "unpacked_size": 188768,
+      "unpacked_sha256_before": "7533238ea465a2ab936b4964aece6b52b53fb9085cc4b85309024c4ab9256367",
+      "unpacked_sha256_after": "744e947d2acbb9eefb6d9a9c03edb8a02ece138eefd735b6ebee3c28762bda76",
+      "packed_sha256_before": "c855840d4f686c125fc57ab655cd649ce4af8f29de344ab7327d255410034964",
+      "packed_sha256_after": "c1f1287a71cf7f5dadf56e1e64e33ab78a783025d1edb47b1c0d191a35b3d869",
+      "new_offset": "0xE68154A"
+    }
+  ],
+  "non_target_entries_byte_identical": true,
+  "old_condition": "messageCode == MSGCODE.FE_SHOW_SKIRMISH_RESULTS (20200)",
+  "new_condition": "(messageCode | 2) == 20202",
+  "accepted_message_codes": [
+    20200,
+    20202
+  ],
+  "branch_target": "FEM_MP_POSTGAME_ROUNDUP via existing gotoShellScreen branch",
+  "changed_byte_count_per_resource": 6,
+  "function_length_changed": false,
+  "new_constants": false,
+  "bitor_handler": "0x00A4DF40",
+  "deployed": true,
+  "runtime_tested": true,
+  "runtime_result": "用户确认对局内直接退出后正常进入结算界面",
+  "runtime_session": "capture/uprising_real_lobby_session/20261128_152754"
+}

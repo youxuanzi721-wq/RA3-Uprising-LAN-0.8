@@ -1,0 +1,424 @@
+{
+  "schema": 1,
+  "project": "RA3-Uprising-LAN-0.8",
+  "license": "MIT",
+  "file_count_excluding_manifest": 83,
+  "bytes_excluding_manifest": 12073712,
+  "files": [
+    {
+      "path": ".gitignore",
+      "size": 130,
+      "sha256": "cf9daaf9153c97574df917fd22cb85c16df51eb1bb95c4cc59fe0719cf940a9f"
+    },
+    {
+      "path": "BUILD_REPORT.json",
+      "size": 810,
+      "sha256": "33c81fc77df59ba17910b4fa721db94643e1351e037543d010e58b18e6b57311"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "size": 711,
+      "sha256": "453fcb2921b8ad7a6f5ab7617fe828091fd0cf80123c38286b58723aace7a1ed"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "size": 1308,
+      "sha256": "5e37efe47d45893579979ee3d540a0c683f69a54a62d8b54836f3ffca857937d"
+    },
+    {
+      "path": "LICENSE",
+      "size": 1066,
+      "sha256": "34d6e0dd6f8d6ff3ff1111ef067724393a6295e6ab54e1ad047db807a219a04f"
+    },
+    {
+      "path": "README.md",
+      "size": 4493,
+      "sha256": "a5366e78ef98bb844900b6bb79d17e7da981efd985ed37eb0a0f91efe521ede9"
+    },
+    {
+      "path": "SECURITY.md",
+      "size": 1086,
+      "sha256": "2342c8976b70861371f3cabf6c56dbb1f6b1ec37ba674df3bb004af014842288"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "size": 1342,
+      "sha256": "25290c9f02a0ee3fe46e45b414fc0bb3d18083d9b8b025486529b2e04b6f8429"
+    },
+    {
+      "path": "VALIDATION.json",
+      "size": 2011,
+      "sha256": "b3b0a38ea85bd6ce9a8a5b30fa800ddb8ca9e246ce190a9bd29e6790c4509afd"
+    },
+    {
+      "path": "docs/BUILD.md",
+      "size": 2430,
+      "sha256": "ff6c2071bebc22d6aafb260a7d6a64171553f7e9a2990bcbc7925d7afc131950"
+    },
+    {
+      "path": "docs/KNOWN_ISSUES.md",
+      "size": 1450,
+      "sha256": "8911858723843a1c43f78cee43c1066eaeebe636448e5914ec97950ea8e89620"
+    },
+    {
+      "path": "docs/TECHNICAL.md",
+      "size": 2802,
+      "sha256": "9b2b647e4994548a3b37b482d16528da59f506b3034a6d2d677d06eeb76fbce5"
+    },
+    {
+      "path": "docs/TESTING.md",
+      "size": 1787,
+      "sha256": "5df218237aa25fdd11f6086d01fbec9b3fe9c81d711cd3141902baee9769e22a"
+    },
+    {
+      "path": "requirements.txt",
+      "size": 59,
+      "sha256": "04b6a1f0890ef77e1bf15f0180bbce434e2facd6ecb1d68d4324210ea030e799"
+    },
+    {
+      "path": "src/analysis/decompress_refpack.py",
+      "size": 3588,
+      "sha256": "c59f18e058855908bb7da079256b684c24993d54afe93b2af92cf35f9eb279b2"
+    },
+    {
+      "path": "src/analysis/disassemble_apt_functions.py",
+      "size": 11578,
+      "sha256": "3aca8e3247ed413e354b5f6ac1d897c9f6321e8537732cf41e1297f7cdda4a1e"
+    },
+    {
+      "path": "src/apt_update_probe.py",
+      "size": 9081,
+      "sha256": "b293e519f5d94de395873d984e7c620ca25390c65cd39f8152c616f3a275592f"
+    },
+    {
+      "path": "src/build.py",
+      "size": 1702,
+      "sha256": "9bb0b27ba4c6de23fdc1a697b822e215b37375a9d320bd4f1b5a5bb499bb7d87"
+    },
+    {
+      "path": "src/build_lan_lobby_port_experiment.py",
+      "size": 17302,
+      "sha256": "db97b5185fb292c9889d96218eec5e5b4d50743fd429e857e51f4f169e25db81"
+    },
+    {
+      "path": "src/build_lan_team_options_fix.py",
+      "size": 14554,
+      "sha256": "7a6eedc151c4d0cb3a3afc768204ff1c5f8e6746cba15f686ff76998ee649641"
+    },
+    {
+      "path": "src/compare_network_core.py",
+      "size": 288,
+      "sha256": "aa512ebd0c3242b6c0513c6cbc59268a44a7bbb0819fec6cbb3a62d00040c062"
+    },
+    {
+      "path": "src/data/lan_entry_resources.bin",
+      "size": 4571889,
+      "sha256": "4d1c965981683e00b4b0667ad8182a00e490fec6893929470b17bf29e7db0e9b"
+    },
+    {
+      "path": "src/data/manager_vtable_spec.json",
+      "size": 7027,
+      "sha256": "c3d549f8ca34a17d52bbb708a430944f703ca4a5252e96b195794aac80b33543"
+    },
+    {
+      "path": "src/data/original_count_human_632610.bin",
+      "size": 162,
+      "sha256": "f68884dddaef02e7a620e16833c264bf77de9e4cce8fd4259e6ff79b3360de5f"
+    },
+    {
+      "path": "src/lan_apt_callback_probe.py",
+      "size": 7012,
+      "sha256": "df1d5685099daea9a7df1c225289ca091664db65cbe37db56c0be56beb21d63c"
+    },
+    {
+      "path": "src/lan_lobby_page_bridge.bin",
+      "size": 544,
+      "sha256": "db22663a832fd3c9d64377dba831ee5323310ee461dcf773b15f43466a34836e"
+    },
+    {
+      "path": "src/lan_lobby_page_bridge.py",
+      "size": 4320,
+      "sha256": "d5d4ea55e8c66de1b7f83aa55bfc9f9f2ff45bb5e038f4409001fc9b2d435f41"
+    },
+    {
+      "path": "src/lan_lobby_page_bridge_disassembly.txt",
+      "size": 19026,
+      "sha256": "ff1c543863af3473e79906bdf29f545f4579e94d8fdf1aa7e43f9119c5aa5a7e"
+    },
+    {
+      "path": "src/lan_lobby_passthrough_controller.bin",
+      "size": 3264,
+      "sha256": "0e75a2e60767406ce1d109ee3b838e45277d16087fb2639aba6a0fac30bb1519"
+    },
+    {
+      "path": "src/lan_lobby_passthrough_controller.py",
+      "size": 4035,
+      "sha256": "352847ad77567de78bc50d56a1ad765a3c43da2ecdd9612e3cee0757c288d2db"
+    },
+    {
+      "path": "src/lan_lobby_passthrough_controller_disassembly.txt",
+      "size": 85022,
+      "sha256": "6427dcc28c7cbd3953985bd958501ea58dbd425ba3aef27e12a09d88098e1a2b"
+    },
+    {
+      "path": "src/lan_lobby_port_experiment.bin",
+      "size": 72048,
+      "sha256": "2ac0462c4c36cf034ec942b5b4a349852afe96655e31dfd50a3486ed3b2e7710"
+    },
+    {
+      "path": "src/lan_lobby_port_experiment_disassembly.txt",
+      "size": 1222848,
+      "sha256": "99f9fe52aa0207d964046b78b8209268d6fef717dfe8581948ff2b238bef74f2"
+    },
+    {
+      "path": "src/lan_lobby_port_experiment_installer.py",
+      "size": 9752,
+      "sha256": "80091f0fb4d2b0c9e1c90bee9fcbf98b678df61d2509e7417f1c938cf7859309"
+    },
+    {
+      "path": "src/lan_lobby_port_experiment_installer_disassembly.txt",
+      "size": 24254,
+      "sha256": "39d9c66ed9aeb437bc7fa3f0eaf8cf1449813a2c73664ac152e06dd16671c2be"
+    },
+    {
+      "path": "src/lan_lobby_port_experiment_installer_manifest.json",
+      "size": 837,
+      "sha256": "de68d8c2a04c493464718f1e1bb102f3535e4d8419592463d0a1d12c39335498"
+    },
+    {
+      "path": "src/lan_lobby_port_experiment_loadable.bin",
+      "size": 74592,
+      "sha256": "6ea54cb085aa77878c837c14659e798d61a8acafcfdffd67d469bce7a05b214c"
+    },
+    {
+      "path": "src/lan_lobby_port_experiment_manifest.json",
+      "size": 32194,
+      "sha256": "6ae2c1bc09affe18b2523dde01d41c5669276accec082a9591b1b379dbe93e1c"
+    },
+    {
+      "path": "src/lan_manager_port.bin",
+      "size": 15560,
+      "sha256": "6b188528149feef03506d894b615d94ed0f219be8fb942d36c1601ef95a98202"
+    },
+    {
+      "path": "src/lan_manager_port_installer.bin",
+      "size": 400,
+      "sha256": "30bc218bf144741678933962ab997feab3eb993b23b6524c7c61b8b8f9b11a70"
+    },
+    {
+      "path": "src/lan_manager_port_installer.py",
+      "size": 19358,
+      "sha256": "7461b61034b53bc99cf8b7f3e8f5e34bd7494fee3acd8560ea0621942a4c145c"
+    },
+    {
+      "path": "src/lan_manager_port_installer_disassembly.txt",
+      "size": 10684,
+      "sha256": "ba9a984dc3e6926b343cd137bd9d9c837c517845d09dfff73c5b7aeb348bf09e"
+    },
+    {
+      "path": "src/lan_manager_port_loadable.bin",
+      "size": 16784,
+      "sha256": "69e919db72ee1d2466a4a9b83d6401aed1d2997ece4eedfc09d9a2c0eb736be1"
+    },
+    {
+      "path": "src/lan_manager_port_manifest.json",
+      "size": 11563,
+      "sha256": "14f21d946274376e3d26b7402a055a6780c6c204fc54bf130abc6cc84a8b282f"
+    },
+    {
+      "path": "src/lan_native_room.bin",
+      "size": 20480,
+      "sha256": "c95663ecccebfcf8f3e692713225d80abadb752ba4d1e8dd5d950df54d4f8987"
+    },
+    {
+      "path": "src/lan_native_room.py",
+      "size": 25333,
+      "sha256": "4868f1a2f4f2f24a4801458b0e12ed9d0bd87375a50d48d8ab95c9a153fd3dd3"
+    },
+    {
+      "path": "src/lan_native_room_disassembly.txt",
+      "size": 154450,
+      "sha256": "b3dfb61d8c7a73e2eec2297e8877f380d43557c1b4f3c5884a0e3999ce865593"
+    },
+    {
+      "path": "src/lan_results_fix.py",
+      "size": 3144,
+      "sha256": "1ca2bd120899dc4650406b70ea9d6057fde6534fcff4a1380fb26fd682c54309"
+    },
+    {
+      "path": "src/lan_results_fix_manifest.json",
+      "size": 3481,
+      "sha256": "93390c10e1a01392d34d578df122e4fd250c86bf880c840d45a3614b23d5fa26"
+    },
+    {
+      "path": "src/lan_return_constant_inline_fix.py",
+      "size": 5342,
+      "sha256": "7b2afa9af6b6e42088bdf5a0f3f9ef364565abc473910102663484a0b78a8fdd"
+    },
+    {
+      "path": "src/lan_return_constant_inline_fix_manifest.json",
+      "size": 4938,
+      "sha256": "77b1fa254cf7669d14fb9962c7cc6cd223aff84d1ce1262c285486c69824943e"
+    },
+    {
+      "path": "src/lan_return_injector.py",
+      "size": 11111,
+      "sha256": "d54fc73b95da4936b7397b7c9e09ecedd95d359548bdcfbdf8e0e66dcd5444d9"
+    },
+    {
+      "path": "src/lan_room_probe.py",
+      "size": 19232,
+      "sha256": "bd19d0e5d1f8028a8613c8a004de92f40a680945a2961032d2dd42d7b3d06838"
+    },
+    {
+      "path": "src/lan_session_controller.py",
+      "size": 14146,
+      "sha256": "14c6db2833b97c15101edf0e0ddc3dc492aba9ad7b51eaddaf6e435764539077"
+    },
+    {
+      "path": "src/lan_ui_controller.py",
+      "size": 15574,
+      "sha256": "966ccf317992ddabbdea0d97fb603a16f5d4f355c3f45cc136433e84ac325390"
+    },
+    {
+      "path": "src/lan_ui_injector.py",
+      "size": 14517,
+      "sha256": "118510b98ffa91c2efae8d2e9e1598c5ca445917767940e0b9a5cc9a2fe596fe"
+    },
+    {
+      "path": "src/launcher.py",
+      "size": 31670,
+      "sha256": "f9cf48d7b265ad9aa49fcf55aeb7da18acd72952f21fbeb5c0653395721caafb"
+    },
+    {
+      "path": "src/native_room_probe.py",
+      "size": 8574,
+      "sha256": "8b5f3704a1c6c1b028ce9947de641f04db5d04d1a5d03895c270d9113493d07e"
+    },
+    {
+      "path": "src/player_config.py",
+      "size": 3736,
+      "sha256": "2a50e08371bd37d009ac47192cef04f69ef7821c5ef79ee7e8951e1f7da9bf6d"
+    },
+    {
+      "path": "src/return_controller.py",
+      "size": 4672,
+      "sha256": "32e092d0310274d7a5bad6045249f4a4d3fcf9b54c2d6b60dfed306eea3ec511"
+    },
+    {
+      "path": "src/ui_factory_probe.py",
+      "size": 2706,
+      "sha256": "371f91775245cfe6b36d93f2d7c773c6757441512c6a6a9a8c0f8c069f1448ad"
+    },
+    {
+      "path": "src/vendor/keystone/__init__.py",
+      "size": 315,
+      "sha256": "95914c94f3f60d1a21387ff0257006ec1b85c0d62e5442d13356a608c82b0cde"
+    },
+    {
+      "path": "src/vendor/keystone/arm64_const.py",
+      "size": 189,
+      "sha256": "59e69969acaabade1b2d45b6db55fb089dfefce16ab6a6d4105c416bb7d4589f"
+    },
+    {
+      "path": "src/vendor/keystone/arm_const.py",
+      "size": 181,
+      "sha256": "0f58e474a715efe82fe47f69abdb2c46bd1fbae32ec5c9c97b286ebe1ca7234e"
+    },
+    {
+      "path": "src/vendor/keystone/evm_const.py",
+      "size": 181,
+      "sha256": "86930aa1110b14bef0c64ecf9b9b818df25ea7cc8d84bfbe9db0c4d7a75cfead"
+    },
+    {
+      "path": "src/vendor/keystone/hexagon_const.py",
+      "size": 197,
+      "sha256": "537fbe6f3f8f3913f1d93d97dc853d6d90afbbf12f3cc447af5ed4352aa9ab01"
+    },
+    {
+      "path": "src/vendor/keystone/keystone.dll",
+      "size": 5410816,
+      "sha256": "3ac03927981fca588c95b2cd1f2f1d64dc33dbd55b362fc7742163647746c3e8"
+    },
+    {
+      "path": "src/vendor/keystone/keystone.py",
+      "size": 8005,
+      "sha256": "5ce2580ae85b7eb3e4589884ee18519d8f1fbb9fb2553640657826762802803a"
+    },
+    {
+      "path": "src/vendor/keystone/keystone_const.py",
+      "size": 2370,
+      "sha256": "c95837217a7a29c3ad79a7b111b53811ec566189c270a82ca27c4c636ff9cb0b"
+    },
+    {
+      "path": "src/vendor/keystone/mips_const.py",
+      "size": 185,
+      "sha256": "71b68093d9cabe6acbb2e2121f355a02c1770b0cb54262a8d8f590595def6e34"
+    },
+    {
+      "path": "src/vendor/keystone/ppc_const.py",
+      "size": 181,
+      "sha256": "0f3e7c6f6063dc206c3ac565c656ad6faf75d69b418e96e3f7de756e233d4349"
+    },
+    {
+      "path": "src/vendor/keystone/sparc_const.py",
+      "size": 189,
+      "sha256": "8f125dc88018f3189d18551595a8ff4352667e2744eef8e4014b59c69a68ebef"
+    },
+    {
+      "path": "src/vendor/keystone/systemz_const.py",
+      "size": 197,
+      "sha256": "e31eb53b52de623c2b8cecb9e7e66bd17a7a51a2135c4886e772f8afcb425b7e"
+    },
+    {
+      "path": "src/vendor/keystone/x86_const.py",
+      "size": 181,
+      "sha256": "b350d9236631e1cba58353179de7aee9c954476ca1dab990d05e34a37e92b5a7"
+    },
+    {
+      "path": "src/vendor/keystone_engine-0.9.2.dist-info/INSTALLER",
+      "size": 4,
+      "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508"
+    },
+    {
+      "path": "src/vendor/keystone_engine-0.9.2.dist-info/LICENSE.TXT",
+      "size": 1714,
+      "sha256": "7a13da338e423e03c54c8faa4d9bc9a9c3c8304ad22102d19890f07ee8886187"
+    },
+    {
+      "path": "src/vendor/keystone_engine-0.9.2.dist-info/METADATA",
+      "size": 1827,
+      "sha256": "aeea4c21cc8c46eb9479c71e7f2f113c5aa25263a0f9b7a69fdedf7045d13162"
+    },
+    {
+      "path": "src/vendor/keystone_engine-0.9.2.dist-info/RECORD",
+      "size": 2374,
+      "sha256": "2299d0ba85dcdac1f48758a49602d323672e0cae89b96142f00bf1ff69593436"
+    },
+    {
+      "path": "src/vendor/keystone_engine-0.9.2.dist-info/REQUESTED",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/vendor/keystone_engine-0.9.2.dist-info/WHEEL",
+      "size": 128,
+      "sha256": "f0ba11ed715105001c9584afe3c5554a05b845f73387c75f6bee10e16228b679"
+    },
+    {
+      "path": "src/vendor/keystone_engine-0.9.2.dist-info/top_level.txt",
+      "size": 9,
+      "sha256": "5d2f4369b6e3ad83724634292e223c9f54624fee695770513bb08b48283af196"
+    },
+    {
+      "path": "src/vendor/keystone_engine-0.9.2.dist-info/zip-safe",
+      "size": 2,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "src/verify_source.py",
+      "size": 8608,
+      "sha256": "34e29624e48dba4560caa99b77a977105ad6214e95b0cb58a6976691445dec6a"
+    }
+  ]
+}

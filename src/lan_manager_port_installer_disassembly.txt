@@ -1,0 +1,236 @@
+port_base=0x10000000
+port_size=0x3CC8
+lan_constructor=0x10002700
+lan_host_test=0x10000410
+stub=0x10004000
+host_query_hook=0x00B0C8CB
+host_query_stub=0x10004110
+host_query_stolen=83 3d 50 73 cf 00 00 74 c4
+host_query_resume=0x00B0C89A
+instructions=78
+generic_apt_hook=false
+normal_skirmish_preserved=true
+normal_room_host_preserved=true
+
+[GameSetup allocation/constructor/mode]
+0x10004000  a1 60 0c 20 10           mov eax, dword ptr [0x10200c60]
+0x10004005  85 c0                    test eax, eax
+0x10004007  75 09                    jne 0x10004012
+0x10004009  a1 4c 73 cf 00           mov eax, dword ptr [0xcf734c]
+0x1000400E  85 c0                    test eax, eax
+0x10004010  74 12                    je 0x10004024
+0x10004012  ff 05 00 41 00 10        inc dword ptr [0x10004100]
+0x10004018  68 58 01 00 00           push 0x158
+0x1000401D  b8 1c cb b0 00           mov eax, 0xb0cb1c
+0x10004022  ff e0                    jmp eax
+0x10004024  68 8c 01 00 00           push 0x18c
+0x10004029  b8 1c cb b0 00           mov eax, 0xb0cb1c
+0x1000402E  ff e0                    jmp eax
+0x10004030  90                       nop 
+0x10004031  90                       nop 
+0x10004032  90                       nop 
+0x10004033  90                       nop 
+0x10004034  90                       nop 
+0x10004035  90                       nop 
+0x10004036  90                       nop 
+0x10004037  90                       nop 
+0x10004038  90                       nop 
+0x10004039  90                       nop 
+0x1000403A  90                       nop 
+0x1000403B  90                       nop 
+0x1000403C  90                       nop 
+0x1000403D  90                       nop 
+0x1000403E  90                       nop 
+0x1000403F  90                       nop 
+0x10004040  8b 15 60 0c 20 10        mov edx, dword ptr [0x10200c60]
+0x10004046  85 d2                    test edx, edx
+0x10004048  75 0a                    jne 0x10004054
+0x1000404A  8b 15 4c 73 cf 00        mov edx, dword ptr [0xcf734c]
+0x10004050  85 d2                    test edx, edx
+0x10004052  74 21                    je 0x10004075
+0x10004054  8b 15 00 58 20 10        mov edx, dword ptr [0x10205800]
+0x1000405A  85 d2                    test edx, edx
+0x1000405C  75 06                    jne 0x10004064
+0x1000405E  8b 15 4c 73 cf 00        mov edx, dword ptr [0xcf734c]
+0x10004064  89 54 24 08              mov dword ptr [esp + 8], edx
+0x10004068  ff 05 04 41 00 10        inc dword ptr [0x10004104]
+0x1000406E  ba 00 27 00 10           mov edx, 0x10002700
+0x10004073  ff e2                    jmp edx
+0x10004075  ba 20 35 b3 00           mov edx, 0xb33520
+0x1000407A  ff e2                    jmp edx
+0x1000407C  90                       nop 
+0x1000407D  90                       nop 
+0x1000407E  90                       nop 
+0x1000407F  90                       nop 
+0x10004080  8b 15 60 0c 20 10        mov edx, dword ptr [0x10200c60]
+0x10004086  85 d2                    test edx, edx
+0x10004088  75 0a                    jne 0x10004094
+0x1000408A  8b 15 4c 73 cf 00        mov edx, dword ptr [0xcf734c]
+0x10004090  85 d2                    test edx, edx
+0x10004092  74 1a                    je 0x100040ae
+0x10004094  3d 32 b9 49 72           cmp eax, 0x7249b932
+0x10004099  75 13                    jne 0x100040ae
+0x1000409B  89 3d 0c 41 00 10        mov dword ptr [0x1000410c], edi
+0x100040A1  ff 05 08 41 00 10        inc dword ptr [0x10004108]
+0x100040A7  ba 17 cb b0 00           mov edx, 0xb0cb17
+0x100040AC  ff e2                    jmp edx
+0x100040AE  3d 5d 73 d6 e0           cmp eax, 0xe0d6735d
+0x100040B3  ba df ca b0 00           mov edx, 0xb0cadf
+0x100040B8  ff e2                    jmp edx
+0x100040BA  90                       nop 
+0x100040BB  90                       nop 
+0x100040BC  90                       nop 
+0x100040BD  90                       nop 
+0x100040BE  90                       nop 
+0x100040BF  90                       nop 
+0x100040C0  90                       nop 
+0x100040C1  90                       nop 
+0x100040C2  90                       nop 
+0x100040C3  90                       nop 
+0x100040C4  90                       nop 
+0x100040C5  90                       nop 
+0x100040C6  90                       nop 
+0x100040C7  90                       nop 
+0x100040C8  90                       nop 
+0x100040C9  90                       nop 
+0x100040CA  90                       nop 
+0x100040CB  90                       nop 
+0x100040CC  90                       nop 
+0x100040CD  90                       nop 
+0x100040CE  90                       nop 
+0x100040CF  90                       nop 
+0x100040D0  90                       nop 
+0x100040D1  90                       nop 
+0x100040D2  90                       nop 
+0x100040D3  90                       nop 
+0x100040D4  90                       nop 
+0x100040D5  90                       nop 
+0x100040D6  90                       nop 
+0x100040D7  90                       nop 
+0x100040D8  90                       nop 
+0x100040D9  90                       nop 
+0x100040DA  90                       nop 
+0x100040DB  90                       nop 
+0x100040DC  90                       nop 
+0x100040DD  90                       nop 
+0x100040DE  90                       nop 
+0x100040DF  90                       nop 
+0x100040E0  90                       nop 
+0x100040E1  90                       nop 
+0x100040E2  90                       nop 
+0x100040E3  90                       nop 
+0x100040E4  90                       nop 
+0x100040E5  90                       nop 
+0x100040E6  90                       nop 
+0x100040E7  90                       nop 
+0x100040E8  90                       nop 
+0x100040E9  90                       nop 
+0x100040EA  90                       nop 
+0x100040EB  90                       nop 
+0x100040EC  90                       nop 
+0x100040ED  90                       nop 
+0x100040EE  90                       nop 
+0x100040EF  90                       nop 
+0x100040F0  90                       nop 
+0x100040F1  90                       nop 
+0x100040F2  90                       nop 
+0x100040F3  90                       nop 
+0x100040F4  90                       nop 
+0x100040F5  90                       nop 
+0x100040F6  90                       nop 
+0x100040F7  90                       nop 
+0x100040F8  90                       nop 
+0x100040F9  90                       nop 
+0x100040FA  90                       nop 
+0x100040FB  90                       nop 
+0x100040FC  90                       nop 
+0x100040FD  90                       nop 
+0x100040FE  90                       nop 
+0x100040FF  90                       nop 
+
+[IsPcGameHost LAN restore]
+0x10004110  51                       push ecx
+0x10004111  52                       push edx
+0x10004112  8b 0d 24 73 cf 00        mov ecx, dword ptr [0xcf7324]
+0x10004118  85 c9                    test ecx, ecx
+0x1000411A  74 22                    je 0x1000413e
+0x1000411C  8b 01                    mov eax, dword ptr [ecx]
+0x1000411E  8b 80 d8 00 00 00        mov eax, dword ptr [eax + 0xd8]
+0x10004124  ff d0                    call eax
+0x10004126  85 c0                    test eax, eax
+0x10004128  74 14                    je 0x1000413e
+0x1000412A  89 c1                    mov ecx, eax
+0x1000412C  b8 10 04 00 10           mov eax, 0x10000410
+0x10004131  ff d0                    call eax
+0x10004133  84 c0                    test al, al
+0x10004135  74 07                    je 0x1000413e
+0x10004137  b8 01 00 00 00           mov eax, 1
+0x1000413C  eb 0c                    jmp 0x1000414a
+0x1000413E  31 c0                    xor eax, eax
+0x10004140  83 3d 50 73 cf 00 00     cmp dword ptr [0xcf7350], 0
+0x10004147  0f 95 c0                 setne al
+0x1000414A  5a                       pop edx
+0x1000414B  59                       pop ecx
+0x1000414C  50                       push eax
+0x1000414D  ba 9a c8 b0 00           mov edx, 0xb0c89a
+0x10004152  ff e2                    jmp edx
+0x10004154  90                       nop 
+0x10004155  90                       nop 
+0x10004156  90                       nop 
+0x10004157  90                       nop 
+0x10004158  90                       nop 
+0x10004159  90                       nop 
+0x1000415A  90                       nop 
+0x1000415B  90                       nop 
+0x1000415C  90                       nop 
+0x1000415D  90                       nop 
+0x1000415E  90                       nop 
+0x1000415F  90                       nop 
+0x10004160  90                       nop 
+0x10004161  90                       nop 
+0x10004162  90                       nop 
+0x10004163  90                       nop 
+0x10004164  90                       nop 
+0x10004165  90                       nop 
+0x10004166  90                       nop 
+0x10004167  90                       nop 
+0x10004168  90                       nop 
+0x10004169  90                       nop 
+0x1000416A  90                       nop 
+0x1000416B  90                       nop 
+0x1000416C  90                       nop 
+0x1000416D  90                       nop 
+0x1000416E  90                       nop 
+0x1000416F  90                       nop 
+0x10004170  90                       nop 
+0x10004171  90                       nop 
+0x10004172  90                       nop 
+0x10004173  90                       nop 
+0x10004174  90                       nop 
+0x10004175  90                       nop 
+0x10004176  90                       nop 
+0x10004177  90                       nop 
+0x10004178  90                       nop 
+0x10004179  90                       nop 
+0x1000417A  90                       nop 
+0x1000417B  90                       nop 
+0x1000417C  90                       nop 
+0x1000417D  90                       nop 
+0x1000417E  90                       nop 
+0x1000417F  90                       nop 
+0x10004180  90                       nop 
+0x10004181  90                       nop 
+0x10004182  90                       nop 
+0x10004183  90                       nop 
+0x10004184  90                       nop 
+0x10004185  90                       nop 
+0x10004186  90                       nop 
+0x10004187  90                       nop 
+0x10004188  90                       nop 
+0x10004189  90                       nop 
+0x1000418A  90                       nop 
+0x1000418B  90                       nop 
+0x1000418C  90                       nop 
+0x1000418D  90                       nop 
+0x1000418E  90                       nop 
+0x1000418F  90                       nop 

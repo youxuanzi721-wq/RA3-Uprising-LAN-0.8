@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "version": "0.8",
+  "source_self_test": "passed",
+  "pyinstaller_build": "passed",
+  "game_started": false,
+  "apt_modified": false,
+  "formal_exe_sha256": "32c17dc07a8836f1330d2b1e042f386d7cf463ffa706acfff7dc4004133330db",
+  "local_rebuild": {
+    "result": "passed",
+    "exe_size": 20202359,
+    "exe_sha256": "c576da8ec8e470c2f48975fd624f4bc817d075c188ac146ac6f31829bbb81d14",
+    "same_bytes_as_formal_exe": false,
+    "note": "重新打包得到不同哈希；不得据此宣称与正式 EXE 字节级一致。构建产物不放入源码仓库。"
+  },
+  "privacy_scan": {
+    "player_names_or_private_paths_found": false,
+    "intentional_author_name_in_license": "姬免兔"
+  },
+  "documentation_links_checked": true,
+  "python_syntax_checked": true,
+  "json_files_checked": true
+}

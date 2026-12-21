@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "player_name": "主机甲",
+  "port_base": "0x10000000",
+  "allocation_size": "0x13000",
+  "stub_offset": "0x12000",
+  "original_port_sha256": "2ac0462c4c36cf034ec942b5b4a349852afe96655e31dfd50a3486ed3b2e7710",
+  "transformed_port_sha256": "63c24dbf7915b82a0b4981eb47cb87b1c37ab7803efac7174c519fec4ce2407d",
+  "loadable_sha256": "6ea54cb085aa77878c837c14659e798d61a8acafcfdffd67d469bce7a05b214c",
+  "loadable_size": 74592,
+  "stub_instructions": 97,
+  "profile_reader_call_site": "0x10004D14",
+  "profile_name_wrapper": "0x100122C0",
+  "profile_name_source": "起义 directory.ini CurrentProfile（诊断，不注入保存名）",
+  "profile_name_override": false,
+  "baseline_function_addresses_preserved": true,
+  "static_verification": "passed",
+  "deployed": false,
+  "runtime_tested": false
+}

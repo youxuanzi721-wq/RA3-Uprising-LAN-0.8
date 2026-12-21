@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "version": "0.8",
+  "license": "MIT",
+  "author": "姬免兔",
+  "authorship_note": "本项目由姬免兔独立完成，社区无参考资料。",
+  "known_issues": [
+    {
+      "issue": "房主在房间仍有真人玩家时退出，可能导致真人玩家卡崩或掉线。",
+      "status": "confirmed",
+      "impact": "会影响其他真人玩家，不属于不影响使用的小问题。"
+    },
+    {
+      "issue": "地图传输功能是否正常。",
+      "status": "untested",
+      "impact": "尚未测试，不宣称正常或失败。"
+    }
+  ],
+  "root_cause": {
+    "wrong_mapping": "0x004CBFB0 -> 0x004D2AF0",
+    "fixed_mapping": "0x004CBFB0 -> 0x004D27D0",
+    "wide_mapping_preserved": "0x004CC2D0 -> 0x004D2AF0",
+    "writer_module": "msvcr80.memcpy",
+    "writer_eip_after_write": "0x78DC5110",
+    "business_caller": "0x004D2287",
+    "copy_length": "0x10",
+    "header_before": "00 38 30 38 3d 00 00 80",
+    "header_after": "00 38 30 38 36 2c 54 54",
+    "hardware_dr7": "0x00DD0005"
+  },
+  "runtime_validation": {
+    "join_success": true,
+    "first_match_start_success": true,
+    "second_match_start_success": true,
+    "note": "修复实验版已完成加入、首局和第二局；正式 EXE 仍需重新完成一次完整双机回归。"
+  },
+  "formal_release": {
+    "same_fixed_lobby_as_runtime_experiment": true,
+    "full_heap_diagnostic_ring_included": false,
+    "source_self_test": "passed",
+    "exe_self_test": "passed",
+    "formal_exe_full_two_machine_tested": false
+  },
+  "hashes": {
+    "formal_exe_sha256": "32c17dc07a8836f1330d2b1e042f386d7cf463ffa706acfff7dc4004133330db",
+    "game_exe_sha256": "19b3542a7d2f7a050b16b2ea5e4ba0231b13c3fb7fcdb2c3e89767d4d354430b",
+    "apt_sha256": "3a4cd06eb9ed23cd0c07b181c47ee9885e5736d8bf73e8bdd8430f29645cae31",
+    "fixed_lobby_sha256": "2ac0462c4c36cf034ec942b5b4a349852afe96655e31dfd50a3486ed3b2e7710",
+    "loadable_sha256": "6ea54cb085aa77878c837c14659e798d61a8acafcfdffd67d469bce7a05b214c"
+  }
+}
